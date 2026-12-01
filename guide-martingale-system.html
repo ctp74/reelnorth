@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Martingale System: Why Doubling Up Fails (With the Maths) | Reel North</title>
+<meta name="description" content="How the Martingale betting system works, the real odds of a losing streak, and why table limits and the house edge mean doubling up fails. Free guide.">
+<link rel="canonical" href="https://reelnorth.net/guide-martingale-system.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Reel North">
+<meta property="og:title" content="Martingale System: Why Doubling Up Fails (With the Maths) | Reel North"><meta property="og:description" content="How the Martingale betting system works, the real odds of a losing streak, and why table limits and the house edge mean doubling up fails. Free guide.">
+<meta property="og:url" content="https://reelnorth.net/guide-martingale-system.html"><meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c6669">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Martingale System: Why Doubling Up Fails", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "Reel North"}, "publisher": {"@type": "Organization", "name": "Reel North"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reelnorth.net/"}, {"@type": "ListItem", "position": 2, "name": "Strategy guides", "item": "https://reelnorth.net/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Martingale System Explained", "item": "https://reelnorth.net/guide-martingale-system.html"}]}</script>
+</head>
+<body>
+<div class="strip"><div class="wrap"><strong>18+</strong><span>Strategy and education only. Gambling always carries a house edge.</span><a href="responsible-gambling.html">Need help? Find support</a></div></div>
+<header class="site-head"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><g fill="var(--on-accent)"><rect x="6" y="9" width="5.5" height="14" rx="1.5"/><rect x="13.25" y="9" width="5.5" height="14" rx="1.5"/><rect x="20.5" y="9" width="5.5" height="14" rx="1.5"/></g><path d="M4 16h24" stroke="var(--accent)" stroke-width="2"/></svg>Reel North</a><nav class="nav" aria-label="Main"><a href="index.html">Canada casinos</a><a href="bonuses.html">Bonuses</a><a href="guides.html">Strategy guides</a><a href="legal-canada.html">Is it legal?</a><a href="responsible-gambling.html">Play safe</a></nav></div></header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="guides.html">Strategy guides</a> / Martingale System Explained</nav>
+<main><div class="wrap layout" style="padding-top:2rem">
+<article class="prose"><p class="eyebrow">Strategy guide · Updated December 2026</p><h1>Martingale System: Why Doubling Up Fails</h1>
+<p class="lede">The Martingale system tells you to double your bet after every loss so that one win recovers everything plus a small profit. It fails because losing streaks long enough to empty your bankroll, or hit the table maximum, are rarer than they look but certain to turn up eventually, and when they do the single loss wipes out dozens of small wins.</p>
+<p>This guide walks through exactly how the system works, the probabilities behind the losing streaks, what a session really looks like, and why no betting pattern changes the house edge. All examples use European roulette's even-money bets (red/black, odd/even, high/low) with round illustrative numbers: a $5 starting bet. The same maths applies to any bet that pays 1 to 1.</p>
+
+<h2>How the Martingale system works</h2>
+<p>The rules are simple, which is a big part of the appeal:</p>
+<ul><li>Start with a base bet, say $5 on red.</li>
+<li>If you win, pocket the $5 profit and go back to $5.</li>
+<li>If you lose, double the bet: $10, then $20, then $40, and so on.</li>
+<li>When a win finally comes, it pays back every loss in the streak and leaves you exactly one base bet ($5) ahead.</li></ul>
+<p>Each run from a $5 bet to the next win is called a cycle. Most cycles are short. On a European wheel the chance of winning an even-money bet is 18 in 37 (the green zero loses), so you lose any single spin with probability 19/37, about 51.4%. On average a cycle lasts about two spins and ends with you $5 up.</p>
+<p>That is the trap. Played for an evening, the Martingale usually produces a slow, steady trickle of small wins, and it feels like it works. The problem is hidden in the rare cycle that doesn't end.</p>
+
+<h2>The maths of a losing streak</h2>
+<p>Because you double after each loss, the stakes grow exponentially. Here is what a run of losses looks like from a $5 base bet on European roulette. The odds column is the chance that any given cycle starts with at least that many losses in a row.</p>
+<table class="plain"><thead><tr><th>Losses in a row</th><th>Total lost so far</th><th>Next bet needed</th><th>Chance per cycle (European)</th></tr></thead><tbody>
+<tr><td>3</td><td class="n">$35</td><td class="n">$40</td><td class="n">about 1 in 7</td></tr>
+<tr><td>4</td><td class="n">$75</td><td class="n">$80</td><td class="n">about 1 in 14</td></tr>
+<tr><td>5</td><td class="n">$155</td><td class="n">$160</td><td class="n">about 1 in 28</td></tr>
+<tr><td>6</td><td class="n">$315</td><td class="n">$320</td><td class="n">about 1 in 55</td></tr>
+<tr><td>7</td><td class="n">$635</td><td class="n">$640</td><td class="n">about 1 in 106</td></tr>
+<tr><td>8</td><td class="n">$1,275</td><td class="n">$1,280</td><td class="n">about 1 in 207</td></tr>
+<tr><td>9</td><td class="n">$2,555</td><td class="n">$2,560</td><td class="n">about 1 in 403</td></tr>
+<tr><td>10</td><td class="n">$5,115</td><td class="n">$5,120</td><td class="n">about 1 in 784</td></tr></tbody></table>
+<p class="terms">Probabilities are (19/37) to the power of the number of losses. On an American wheel with a double zero, the chance of losing a single even-money spin rises to 20/38, and seven losses in a row becomes about 1 in 89.</p>
+<p>Look at the right-hand column. A run of seven losses sounds unlikely, but at roughly one in 106 cycles, and with each cycle lasting about two spins, that works out at about one such streak every 215 spins or so on average. At that point you have lost $635 and need to bet $640 just to win back your original $5.</p>
+
+<h2>Why table limits and bankrolls break the system</h2>
+<p>The Martingale only "works" if you can keep doubling forever. In reality two walls stop you:</p>
+<ul><li><b>Your bankroll.</b> To survive seven losses in a row from $5, you need $635 on hand. To survive ten, you need $5,115. Every extra step of protection doubles the money you are putting at risk to win $5.</li>
+<li><b>The table maximum.</b> Tables have a top bet. Take an illustrative table with a $5 minimum and a $500 maximum: after seven losses the next bet would need to be $640, which the table won't accept. The ladder simply ends. Limits like this aren't there to stop the Martingale specifically, but they cap every progression that relies on unlimited doubling.</li></ul>
+<p>Either way, you end up with a fixed number of doublings you can afford, and a streak of that length will eventually arrive. The table below shows how a bigger bankroll changes the picture for a $5 base bet. It makes the disaster rarer, but bigger.</p>
+<table class="plain"><thead><tr><th>Bankroll covers</th><th>Bankroll needed</th><th>Chance a cycle busts</th><th>Cycles until bust is 50/50</th><th>Average result per cycle</th></tr></thead><tbody>
+<tr><td>5 bets</td><td class="n">$155</td><td class="n">about 1 in 28</td><td class="n">about 19</td><td class="n">−$0.71</td></tr>
+<tr><td>6 bets</td><td class="n">$315</td><td class="n">about 1 in 55</td><td class="n">about 37</td><td class="n">−$0.87</td></tr>
+<tr><td>7 bets</td><td class="n">$635</td><td class="n">about 1 in 106</td><td class="n">about 73</td><td class="n">−$1.03</td></tr>
+<tr><td>8 bets</td><td class="n">$1,275</td><td class="n">about 1 in 207</td><td class="n">about 143</td><td class="n">−$1.19</td></tr>
+<tr><td>10 bets</td><td class="n">$5,115</td><td class="n">about 1 in 784</td><td class="n">about 543</td><td class="n">−$1.53</td></tr></tbody></table>
+<p class="terms">European roulette, even-money bets, $5 base bet. "Cycles until bust is 50/50" is the number of cycles after which you are more likely than not to have hit the losing streak that empties the bankroll.</p>
+<p>Notice the last column. The average result gets <em>worse</em> as the bankroll grows, because you are putting more money through the wheel and every dollar bet loses 2.7% on average. A bigger bankroll buys you more time, not a better result.</p>
+
+<h2>Worked example: a $100 goal</h2>
+<p>Suppose you bring $635, start at $5, and decide to stop once you are $100 ahead. That needs 20 successful cycles in a row without a seven-loss streak.</p>
+<ul><li>Chance of reaching the $100 goal first: about 83%.</li>
+<li>Chance of hitting a seven-loss streak along the way: about 17%, roughly 1 in 6. When that happens you lose the full $635 streak, minus whatever $5 wins you had banked before it.</li></ul>
+<p>Most nights, then, you walk away $100 up, which is exactly why the system feels convincing. But about one night in six you lose several hundred dollars, and averaged over many nights the losses outweigh the wins. Carry on past the goal and the odds turn against you fast: over 100 cycles the chance of at least one seven-loss streak is about 61%, and over 500 cycles it is above 99%.</p>
+
+<h2>The house edge doesn't care how you bet</h2>
+<p>This is the core point, and it applies to every betting system. On European roulette each even-money bet returns, on average, 97.3 cents for every dollar wagered. That 2.7% <a href="guide-house-edge.html">house edge</a> comes from the green zero: it is a losing pocket for every even-money bet, so you win 18 times in 37 but are only paid as if it were a fair coin toss.</p>
+<p>Changing the size of your bets changes how your results are spread out: many small wins and the occasional large loss, in the Martingale's case. It cannot change the average. We checked this directly: across every bankroll in the table above, the average loss per cycle divided by the average amount wagered per cycle comes out at exactly 2.7%, the same as flat betting $5 a spin. No strategy removes the house edge. On an American wheel the edge is about 5.26%, so the system fares even worse there.</p>
+<p>The spins are also independent. The wheel has no memory, so a run of black does not make red "due." Seven blacks in a row leaves the next spin at the same 18 in 37 chance of red as any other. Our guide to <a href="guide-roulette-odds.html">roulette odds and systems</a> covers the probabilities for every bet on the layout.</p>
+
+<h2>Variations: reverse, grand and mini Martingale</h2>
+<p>Several popular systems are tweaks on the same idea. None of them change the average outcome.</p>
+<ul><li><b>Reverse Martingale (Paroli):</b> double after a <em>win</em> instead of a loss, and reset after a set number of wins or any loss. For example, let a $5 bet ride for three wins to finish $35 ahead. Three wins in a row on European roulette happens about 1 in 9 times; the rest of the time you lose $5. Losses are small and wins are occasional, the mirror image of the Martingale, and the average loss per dollar wagered is still 2.7%.</li>
+<li><b>Grand Martingale:</b> double and add one more unit after each loss. The stakes climb even faster, so you hit the bankroll or table limit sooner.</li>
+<li><b>Mini Martingale:</b> cap the progression at a few steps and accept the loss when you reach it. This simply makes the "bust" a planned, smaller and more frequent event.</li></ul>
+<p>Other progressions such as Fibonacci, Labouchère and d'Alembert rearrange the same trade-off between frequent small results and rare large ones.</p>
+
+<h2>Common mistakes</h2>
+<ul><li><b>Judging the system by a good night.</b> A short session will usually end in profit. That's the system's shape, not proof it works.</li>
+<li><b>Believing a colour is "due."</b> Each spin is independent; past results don't change the next one.</li>
+<li><b>Chasing with money you didn't plan to spend.</b> Topping up mid-streak to make the next double is how a $635 loss becomes a much bigger one.</li>
+<li><b>Using it to clear a bonus.</b> Many bonus terms have a maximum bet rule, and a doubling streak can break it fast, which can void the bonus and any winnings from it.</li>
+<li><b>Ignoring the zero.</b> The green pocket is where the house edge comes from. Even-money bets aren't really 50/50.</li></ul>
+
+<h2>When to walk away</h2>
+<p>If you enjoy betting on red and black, treat the Martingale as entertainment with a known cost, not a plan to come out ahead. Decide your total budget before you start, fix the most you will bet on any single spin, and stop when either limit is reached rather than doubling into it. Our <a href="guide-bankroll-management.html">bankroll management guide</a> explains how to set session budgets, loss limits and time limits.</p>
+<p>If you notice you are chasing losses, raising stakes to win money back, or playing longer than you meant to, take a break. Support options and practical tools are on our <a href="responsible-gambling.html">responsible gambling page</a>.</p></article>
+<aside class="aside"><div class="box"><h3>More guides</h3><ul><li><a href="guide-slot-rtp-volatility.html">Slot RTP and Volatility</a></li><li><a href="guide-blackjack-basic-strategy.html">Blackjack Basic Strategy</a></li><li><a href="guide-roulette-odds.html">Roulette Odds and Systems</a></li><li><a href="guide-bankroll-management.html">Bankroll Management</a></li><li><a href="guide-free-spins.html">Free Spins Explained</a></li><li><a href="guide-no-deposit-bonuses.html">No-Deposit Bonuses Explained</a></li><li><a href="guide-cashback-reload-bonuses.html">Cashback and Reload Bonuses</a></li><li><a href="bonuses.html">Bonus calculator</a></li></ul></div>
+<div class="box"><h3>Play within limits</h3><p style="margin:0;font-size:.92rem">No strategy removes the house edge. Set a budget before you play. <a href="responsible-gambling.html">Get support</a></p></div></aside></div></main>
+<footer class="site-foot"><div class="wrap">
+  <div><div class="age">18+</div>
+    <p><b>Reel North</b> reviews online casinos for Canadian players outside Ontario and Alberta, and publishes free strategy and safer-gambling guides for readers everywhere.</p>
+    <p class="fine">We earn a commission when you sign up through some links. That never changes our scores or what we write about a casino's weak points. Casino links work only from Canada, outside Ontario and Alberta. Gambling is entertainment, not income. Set limits and stop when you reach them.</p></div>
+  <div><h4>Canada</h4><ul><li><a href="888casino-review.html">888casino review</a></li><li><a href="ice-casino-review.html">Ice Casino review</a></li><li><a href="v-vegas-review.html">V.Vegas review</a></li><li><a href="verde-casino-review.html">Verde Casino review</a></li><li><a href="slotoro-review.html">Slotoro review</a></li><li><a href="hitnspin-review.html">Hit'n'Spin review</a></li><li><a href="fs-casino-review.html">FS Casino review</a></li><li><a href="fieryplay-review.html">FieryPlay review</a></li><li><a href="betory-review.html">Betory review</a></li>
+    <li><a href="interac-casinos-canada.html">Interac casinos</a></li><li><a href="casino-withdrawals-verification.html">Withdrawals and verification</a></li><li><a href="ice-casino-vs-v-vegas.html">Ice Casino vs V.Vegas</a></li><li><a href="online-casinos-british-columbia.html">British Columbia</a></li><li><a href="online-casinos-quebec.html">Québec</a></li></ul></div>
+  <div><h4>Learn</h4><ul><li><a href="guide-wagering-requirements.html">Wagering Requirements Explained</a></li><li><a href="guide-slot-rtp-volatility.html">Slot RTP and Volatility</a></li><li><a href="guide-blackjack-basic-strategy.html">Blackjack Basic Strategy</a></li><li><a href="guide-roulette-odds.html">Roulette Odds and Systems</a></li><li><a href="guide-bankroll-management.html">Bankroll Management</a></li><li><a href="high-rtp-slots.html">Highest RTP slots</a></li>
+    <li><a href="bonuses.html">Bonus calculator</a></li><li><a href="legal-canada.html">Online casino law by province</a></li>
+    <li><a href="responsible-gambling.html">Responsible gambling</a></li><li><a href="about.html">About and affiliate disclosure</a></li>
+    <li><a href="privacy.html">Privacy</a></li></ul></div>
+</div><div class="wrap"><p class="fine" style="padding-bottom:1.6rem">© 2026 Reel North. Last reviewed October 2026. Lower-Risk Gambling Guidelines: <a href="https://gamblingguidelines.ca/" rel="noopener">gamblingguidelines.ca</a>.</p></div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>
