@@ -11,7 +11,7 @@ Take the first unchecked topic unless a later one is clearly more timely. Mark d
 - [x] Cashback and reload bonuses: how to work out their value — guide-cashback-reload-bonuses.html (2026-11-27)
 - [x] Martingale system: why doubling up fails (with the maths) — guide-martingale-system.html (2026-12-01)
 - [x] Progressive jackpots: odds, RTP and when they are worth playing — guide-progressive-jackpots.html (2026-12-04)
-- [ ] Megaways slots: how they work and what changes the RTP
+- [x] Megaways slots: how they work and what changes the RTP — guide-megaways-slots.html (2026-12-08)
 - [ ] Bonus buy features: cost, RTP and risk
 - [ ] Live dealer casino games: how they work and their house edge
 - [ ] Blackjack side bets: odds and house edge
