@@ -13,7 +13,7 @@ Take the first unchecked topic unless a later one is clearly more timely. Mark d
 - [x] Progressive jackpots: odds, RTP and when they are worth playing — guide-progressive-jackpots.html (2026-12-04)
 - [x] Megaways slots: how they work and what changes the RTP — guide-megaways-slots.html (2026-12-08)
 - [x] Bonus buy features: cost, RTP and risk — guide-bonus-buy-slots.html (2026-12-11)
-- [ ] Live dealer casino games: how they work and their house edge
+- [x] Live dealer casino games: how they work and their house edge — guide-live-dealer-games.html (2026-12-15)
 - [ ] Blackjack side bets: odds and house edge
 - [ ] Blackjack card counting: what it is and why online casinos defeat it
 - [ ] Roulette bet types and payouts, with probabilities
