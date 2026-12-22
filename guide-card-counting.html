@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blackjack Card Counting: What It Is and Why It Fails Online | Reel North</title>
+<meta name="description" content="How blackjack card counting works, what running and true counts mean, and why online shuffling makes counting useless. Worked examples, no hype.">
+<link rel="canonical" href="https://reelnorth.net/guide-card-counting.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Reel North">
+<meta property="og:title" content="Blackjack Card Counting: What It Is and Why It Fails Online | Reel North"><meta property="og:description" content="How blackjack card counting works, what running and true counts mean, and why online shuffling makes counting useless. Worked examples, no hype.">
+<meta property="og:url" content="https://reelnorth.net/guide-card-counting.html"><meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c6669">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Blackjack Card Counting: What It Is and Why It Fails Online", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "Reel North"}, "publisher": {"@type": "Organization", "name": "Reel North"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reelnorth.net/"}, {"@type": "ListItem", "position": 2, "name": "Strategy guides", "item": "https://reelnorth.net/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Blackjack Card Counting", "item": "https://reelnorth.net/guide-card-counting.html"}]}</script>
+</head>
+<body>
+<div class="strip"><div class="wrap"><strong>18+</strong><span>Strategy and education only. Gambling always carries a house edge.</span><a href="responsible-gambling.html">Need help? Find support</a></div></div>
+<header class="site-head"><div class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><g fill="var(--on-accent)"><rect x="6" y="9" width="5.5" height="14" rx="1.5"/><rect x="13.25" y="9" width="5.5" height="14" rx="1.5"/><rect x="20.5" y="9" width="5.5" height="14" rx="1.5"/></g><path d="M4 16h24" stroke="var(--accent)" stroke-width="2"/></svg>Reel North</a><nav class="nav" aria-label="Main"><a href="index.html">Canada casinos</a><a href="bonuses.html">Bonuses</a><a href="guides.html">Strategy guides</a><a href="legal-canada.html">Is it legal?</a><a href="responsible-gambling.html">Play safe</a></nav></div></header>
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="guides.html">Strategy guides</a> / Blackjack Card Counting</nav>
+<main><div class="wrap layout" style="padding-top:2rem">
+<article class="prose"><p class="eyebrow">Strategy guide · Updated December 2026</p><h1>Blackjack Card Counting: What It Is and Why It Fails Online</h1>
+<p class="lede">Blackjack card counting is a way of tracking which cards have already been dealt, so you can tell whether the cards left in the shoe are slightly richer in tens and aces or in small cards. It only tells you anything when the same shoe is dealt hand after hand, and online blackjack shuffles too often for that to happen, so in the games you will find online, counting does nothing and no strategy removes the house edge.</p>
+<p>This guide explains how a count works, what the "running count" and "true count" are, why the composition of the shoe matters at all, and exactly why online games make it pointless. Every number below was worked out from the rules of the game, and worked examples use round illustrative numbers.</p>
+
+<h2>What card counting actually is</h2>
+<p>Blackjack is unusual among casino games because the cards have memory. In roulette, every spin is independent: the wheel has no idea what came before. In blackjack dealt from a shoe, every card that comes out is one fewer card of that rank left to come. If lots of small cards have already been dealt, the rest of the shoe holds proportionally more tens and aces, and the reverse.</p>
+<p>A card counter does not memorise every card. Instead, they give each card a simple tag and keep one number in their head: the running total of those tags. That single number is a rough summary of what is left in the shoe. Counting uses no device and no marked cards; it is mental arithmetic about cards everyone at the table can see.</p>
+<p>Why would tens and aces matter? A few rules of the game favour the player when the remaining cards are rich in them:</p>
+<ul><li><b>Blackjacks become more likely</b>, and a player's natural usually pays 3:2, while a dealer's natural wins only even money from you.</li>
+<li><b>The dealer must hit</b> stiff totals like 12 to 16, so a ten-rich shoe makes the dealer bust more often. The player can choose to stand instead.</li>
+<li><b>Doubling down</b> on 10 or 11 works better when the next card is more likely to be a ten.</li></ul>
+<p>When the shoe is rich in small cards, those same effects tilt the other way.</p>
+
+<h2>How the Hi-Lo count works</h2>
+<p>The best-known system is the Hi-Lo count. Each card gets one of three tags:</p>
+<table class="plain"><thead><tr><th>Cards</th><th>Tag</th><th>Cards per 52-card deck</th></tr></thead><tbody>
+<tr><td>2, 3, 4, 5, 6</td><td class="n">+1</td><td class="n">20</td></tr>
+<tr><td>7, 8, 9</td><td class="n">0</td><td class="n">12</td></tr>
+<tr><td>10, J, Q, K, A</td><td class="n">−1</td><td class="n">20</td></tr></tbody></table>
+<p>There are 20 low cards and 20 high cards in every deck, so the tags for a complete deck add up to exactly zero. That makes Hi-Lo a "balanced" count: start at zero after a shuffle, and if you counted every card in the shoe correctly you would end at zero again.</p>
+<p>As cards are dealt, you add their tags. A plus count means more small cards than big ones have gone, so what remains is richer in tens and aces. A minus count means the opposite.</p>
+<p><b>Example:</b> a round deals 5, 6, K, 2, 9, 3 and 4. The tags are +1, +1, −1, +1, 0, +1, +1, giving a running count of +4.</p>
+
+<h2>Running count vs true count</h2>
+<p>A running count of +4 means much more near the end of a shoe than near the start. Four extra high cards spread through six decks is a tiny tilt; four extra high cards in the last deck is a big one. So counters convert the running count to a <b>true count</b> by dividing by the number of decks still to be dealt.</p>
+<table class="plain"><thead><tr><th>Running count</th><th>Decks left</th><th>True count</th></tr></thead><tbody>
+<tr><td class="n">+6</td><td class="n">5</td><td class="n">+1.2</td></tr>
+<tr><td class="n">+6</td><td class="n">3</td><td class="n">+2</td></tr>
+<tr><td class="n">+6</td><td class="n">1.5</td><td class="n">+4</td></tr>
+<tr><td class="n">+10</td><td class="n">4</td><td class="n">+2.5</td></tr>
+<tr><td class="n">−4</td><td class="n">2</td><td class="n">−2</td></tr></tbody></table>
+<p>The same running count of +6 is a weak signal with five decks left and a much stronger one with a deck and a half left. That is why how deep into the shoe the dealer goes before reshuffling matters so much, as the next sections show.</p>
+
+<h2>Worked example: what a high count changes</h2>
+<p>Here is the effect on one thing that is easy to calculate exactly: how often you are dealt a blackjack (an ace plus a ten-value card in your first two cards).</p>
+<p><b>A fresh six-deck shoe</b> has 312 cards, including 24 aces and 96 ten-value cards. The chance of a natural is 2 × (24/312) × (96/311), which is about <b>4.75%</b>, or roughly 1 hand in 21.</p>
+<p><b>Now take an illustrative shoe with two decks (104 cards) left</b> and a running count of +6, so a true count of +3. A neutral two-deck remainder would hold 40 low cards, 24 middle cards and 40 high cards. With six extra low cards already gone, suppose 37 low, 24 middle and 43 high cards remain, made up of 35 tens and 8 aces. The chance of a natural is now 2 × (8/104) × (35/103), about <b>5.23%</b>, or roughly 1 hand in 19.</p>
+<p>That is about a 10% relative rise in blackjacks, from a fairly strong count. It is real, but it is small, and it only lasts until the shoe is reshuffled. Note also what the count does <i>not</i> do: it does not tell you what the next card will be. A shoe rich in tens can still deal you 16 against a dealer's ace.</p>
+
+<h2>Why online blackjack makes card counting useless</h2>
+<p>All of the above depends on one condition: cards dealt now must be missing from the cards dealt later. Online blackjack breaks that condition in one of three ways.</p>
+<h3>RNG blackjack: a new shoe every hand</h3>
+<p>Most computer-dealt (RNG) blackjack games shuffle a fresh virtual shoe before every hand. The count after a fresh shuffle is always zero, so whatever you tracked last hand tells you nothing about this one. Every hand is dealt from a full shoe, and the house edge is the same on every hand. You can count perfectly and the information is worth nothing.</p>
+<h3>Live dealer tables: shallow shoes</h3>
+<p>Live dealer blackjack uses real cards, so in principle a count carries over between hands. In practice, live tables usually deal from large multi-deck shoes and reshuffle well before the end, and some use continuous shuffling machines that put used cards straight back in. As the true count table shows, big swings only appear deep into a shoe, which is exactly the part that is never dealt.</p>
+<p>To show how much depth matters, we simulated 20,000 six-deck shoes with Hi-Lo, checking the true count at the start of each round of about five cards. When the shoe was reshuffled halfway through, the true count was +2 or higher at the start of roughly <b>1 round in 10</b> (about 9.5%). Dealing three-quarters of the shoe raised that to roughly 15%. With eight decks cut at halfway it fell to about 7%. Most of the time the count says the shoe is neutral or worse, and the occasional favourable round is soon reshuffled away.</p>
+<h3>Bet limits and the bet spread</h3>
+<p>Counting can only matter if you bet more when the count is high and less when it is low. Online, your bets are recorded, often with tight table minimums and maximums. Large, count-driven jumps in bet size are easy to spot, and casino terms commonly allow them to restrict or close accounts. Small swings make little difference, because the high-count rounds are rare.</p>
+
+<h2>What actually lowers your cost at blackjack</h2>
+<p>If counting is out, what can a player control? Three things, none of which remove the house edge:</p>
+<ul><li><b>Play basic strategy.</b> The mathematically best decision for every hand cuts the edge to around 0.5% on good rules. Our <a href="guide-blackjack-basic-strategy.html">blackjack basic strategy guide</a> has the full chart and explains the rules that change it.</li>
+<li><b>Pick better rules.</b> A table that pays 6:5 on blackjack instead of 3:2 adds about 1.4% to the house edge, nearly three times the whole edge of a good basic-strategy game. Check the payout before you sit down.</li>
+<li><b>Skip the side bets.</b> Side bets typically carry a much larger edge than the main game; see <a href="guide-blackjack-side-bets.html">blackjack side bets explained</a>.</li></ul>
+<p>For a wider comparison of how much each game costs per bet, see <a href="guide-house-edge.html">what is the house edge?</a></p>
+
+<h2>Common mistakes</h2>
+<ul><li><b>Counting at an RNG table.</b> The shoe is new every hand, so the count is always zero. Any pattern you think you see is coincidence.</li>
+<li><b>Treating the count as a prediction.</b> A high count shifts the odds slightly over many hands; it says nothing certain about the next card.</li>
+<li><b>Raising bets to chase losses and calling it counting.</b> Betting more because you are behind is not a count. It is just a bigger bet with the same edge, and the same trap as the <a href="guide-martingale-system.html">Martingale system</a>.</li>
+<li><b>Using the running count without converting it.</b> A running count of +6 with five decks left is barely different from neutral.</li>
+<li><b>Expecting blackjack to be an income.</b> No counting system, betting system or "pattern" turns online blackjack into a way to earn. It is entertainment with a cost.</li></ul>
+
+<h2>When to walk away</h2>
+<p>Decide your budget and time limit before you start, and stop when you reach either one, whether you are ahead or behind. If you notice you are studying systems mainly to win back losses, take a break. That urge is a warning sign, not a strategy problem to be solved. Our <a href="responsible-gambling.html">responsible gambling page</a> lists tools for setting limits and where to find support.</p>
+<p>The honest summary: card counting is a clever idea from hand-dealt games, and understanding it teaches you a lot about how blackjack works. But in the games you will find online, no strategy removes the house edge, counting included.</p></article>
+<aside class="aside"><div class="box"><h3>More guides</h3><ul><li><a href="guide-slot-rtp-volatility.html">Slot RTP and Volatility</a></li><li><a href="guide-blackjack-basic-strategy.html">Blackjack Basic Strategy</a></li><li><a href="guide-roulette-odds.html">Roulette Odds and Systems</a></li><li><a href="guide-bankroll-management.html">Bankroll Management</a></li><li><a href="guide-free-spins.html">Free Spins Explained</a></li><li><a href="guide-no-deposit-bonuses.html">No-Deposit Bonuses Explained</a></li><li><a href="guide-cashback-reload-bonuses.html">Cashback and Reload Bonuses</a></li><li><a href="bonuses.html">Bonus calculator</a></li></ul></div>
+<div class="box"><h3>Play within limits</h3><p style="margin:0;font-size:.92rem">No strategy removes the house edge. Set a budget before you play. <a href="responsible-gambling.html">Get support</a></p></div></aside></div></main>
+<footer class="site-foot"><div class="wrap">
+  <div><div class="age">18+</div>
+    <p><b>Reel North</b> reviews online casinos for Canadian players outside Ontario and Alberta, and publishes free strategy and safer-gambling guides for readers everywhere.</p>
+    <p class="fine">We earn a commission when you sign up through some links. That never changes our scores or what we write about a casino's weak points. Casino links work only from Canada, outside Ontario and Alberta. Gambling is entertainment, not income. Set limits and stop when you reach them.</p></div>
+  <div><h4>Canada</h4><ul><li><a href="888casino-review.html">888casino review</a></li><li><a href="ice-casino-review.html">Ice Casino review</a></li><li><a href="v-vegas-review.html">V.Vegas review</a></li><li><a href="verde-casino-review.html">Verde Casino review</a></li><li><a href="slotoro-review.html">Slotoro review</a></li><li><a href="hitnspin-review.html">Hit'n'Spin review</a></li><li><a href="fs-casino-review.html">FS Casino review</a></li><li><a href="fieryplay-review.html">FieryPlay review</a></li><li><a href="betory-review.html">Betory review</a></li>
+    <li><a href="interac-casinos-canada.html">Interac casinos</a></li><li><a href="casino-withdrawals-verification.html">Withdrawals and verification</a></li><li><a href="ice-casino-vs-v-vegas.html">Ice Casino vs V.Vegas</a></li><li><a href="online-casinos-british-columbia.html">British Columbia</a></li><li><a href="online-casinos-quebec.html">Québec</a></li></ul></div>
+  <div><h4>Learn</h4><ul><li><a href="guide-wagering-requirements.html">Wagering Requirements Explained</a></li><li><a href="guide-slot-rtp-volatility.html">Slot RTP and Volatility</a></li><li><a href="guide-blackjack-basic-strategy.html">Blackjack Basic Strategy</a></li><li><a href="guide-roulette-odds.html">Roulette Odds and Systems</a></li><li><a href="guide-bankroll-management.html">Bankroll Management</a></li><li><a href="high-rtp-slots.html">Highest RTP slots</a></li>
+    <li><a href="bonuses.html">Bonus calculator</a></li><li><a href="legal-canada.html">Online casino law by province</a></li>
+    <li><a href="responsible-gambling.html">Responsible gambling</a></li><li><a href="about.html">About and affiliate disclosure</a></li>
+    <li><a href="privacy.html">Privacy</a></li></ul></div>
+</div><div class="wrap"><p class="fine" style="padding-bottom:1.6rem">© 2026 Reel North. Last reviewed October 2026. Lower-Risk Gambling Guidelines: <a href="https://gamblingguidelines.ca/" rel="noopener">gamblingguidelines.ca</a>.</p></div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>

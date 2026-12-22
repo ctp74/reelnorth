@@ -15,7 +15,7 @@ Take the first unchecked topic unless a later one is clearly more timely. Mark d
 - [x] Bonus buy features: cost, RTP and risk — guide-bonus-buy-slots.html (2026-12-11)
 - [x] Live dealer casino games: how they work and their house edge — guide-live-dealer-games.html (2026-12-15)
 - [x] Blackjack side bets: odds and house edge — guide-blackjack-side-bets.html (2026-12-18)
-- [ ] Blackjack card counting: what it is and why online casinos defeat it
+- [x] Blackjack card counting: what it is and why online casinos defeat it — guide-card-counting.html (2026-12-22)
 - [ ] Roulette bet types and payouts, with probabilities
 - [ ] Hit frequency vs RTP in slots
 - [ ] Gambler's fallacy and hot/cold streaks
