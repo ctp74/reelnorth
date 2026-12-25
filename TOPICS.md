@@ -16,7 +16,7 @@ Take the first unchecked topic unless a later one is clearly more timely. Mark d
 - [x] Live dealer casino games: how they work and their house edge — guide-live-dealer-games.html (2026-12-15)
 - [x] Blackjack side bets: odds and house edge — guide-blackjack-side-bets.html (2026-12-18)
 - [x] Blackjack card counting: what it is and why online casinos defeat it — guide-card-counting.html (2026-12-22)
-- [ ] Roulette bet types and payouts, with probabilities
+- [x] Roulette bet types and payouts, with probabilities — guide-roulette-bets-payouts.html (2026-12-25)
 - [ ] Hit frequency vs RTP in slots
 - [ ] Gambler's fallacy and hot/cold streaks
 - [ ] How random number generators (RNG) are tested
